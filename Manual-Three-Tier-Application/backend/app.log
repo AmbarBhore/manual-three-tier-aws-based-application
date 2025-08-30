@@ -1,0 +1,77 @@
+nohup: ignoring input
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2025-08-30T09:58:40.606+05:30  INFO 4868 --- [           main] com.ambar.rmm.RmmApplication             : Starting RmmApplication v0.0.1-SNAPSHOT using Java 17.0.16 with PID 4868 (/root/Manual-Three-Tier-Application/backend/target/rmm-backend-0.0.1-SNAPSHOT.jar started by root in /root/Manual-Three-Tier-Application/backend)
+2025-08-30T09:58:40.609+05:30  INFO 4868 --- [           main] com.ambar.rmm.RmmApplication             : No active profile set, falling back to 1 default profile: "default"
+2025-08-30T09:58:46.545+05:30  INFO 4868 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-30T09:58:46.839+05:30  INFO 4868 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 255 ms. Found 2 JPA repository interfaces.
+2025-08-30T09:58:51.272+05:30  INFO 4868 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-08-30T09:58:51.365+05:30  INFO 4868 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-30T09:58:51.374+05:30  INFO 4868 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-08-30T09:58:51.866+05:30  INFO 4868 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-30T09:58:51.867+05:30  INFO 4868 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 11032 ms
+2025-08-30T09:58:54.802+05:30  INFO 4868 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-30T09:58:55.213+05:30  INFO 4868 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-08-30T09:58:55.586+05:30  INFO 4868 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-30T09:58:57.201+05:30  INFO 4868 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-30T09:58:57.320+05:30  INFO 4868 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-30T09:58:59.070+05:30  INFO 4868 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2133b712
+2025-08-30T09:58:59.083+05:30  INFO 4868 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-30T09:58:59.605+05:30  WARN 4868 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-30T09:59:03.249+05:30  INFO 4868 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-30T09:59:03.347+05:30  INFO 4868 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-30T09:59:04.258+05:30  WARN 4868 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-30T09:59:06.464+05:30  INFO 4868 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2025-08-30T09:59:06.632+05:30  INFO 4868 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path ''
+2025-08-30T09:59:06.679+05:30  INFO 4868 --- [           main] com.ambar.rmm.RmmApplication             : Started RmmApplication in 28.525 seconds (process running for 31.742)
+2025-08-30T10:11:51.158+05:30  INFO 4868 --- [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-30T10:11:51.159+05:30  INFO 4868 --- [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-30T10:11:51.160+05:30  INFO 4868 --- [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: select t1_0.id,t1_0.name from tenants t1_0
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: select t1_0.id,t1_0.name from tenants t1_0
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: select t1_0.id,t1_0.name from tenants t1_0
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: select t1_0.id,t1_0.name from tenants t1_0
+Hibernate: insert into agents (ip_address,name,status) values (?,?,?)
+Hibernate: insert into agents (ip_address,name,status) values (?,?,?)
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+2025-08-30T13:34:16.268+05:30  WARN 4868 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2h18m16s278ms324µs694ns).
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: insert into agents (ip_address,name,status) values (?,?,?)
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: insert into agents (ip_address,name,status) values (?,?,?)
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+2025-08-30T15:18:43.340+05:30  WARN 4868 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=34m56s274ms649µs424ns).
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0
+Hibernate: insert into agents (ip_address,name,status) values (?,?,?)
+Hibernate: select a1_0.id,a1_0.ip_address,a1_0.name,a1_0.status from agents a1_0

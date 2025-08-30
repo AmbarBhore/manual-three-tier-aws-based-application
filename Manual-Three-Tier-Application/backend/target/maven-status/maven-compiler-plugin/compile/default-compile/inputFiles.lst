@@ -1,0 +1,10 @@
+/root/Manual-Three-Tier-Application/backend/src/main/java/com/ambar/rmm/service/AgentService.java
+/root/Manual-Three-Tier-Application/backend/src/main/java/com/ambar/rmm/service/TenantService.java
+/root/Manual-Three-Tier-Application/backend/src/main/java/com/ambar/rmm/repository/AgentRepository.java
+/root/Manual-Three-Tier-Application/backend/src/main/java/com/ambar/rmm/controller/TenantController.java
+/root/Manual-Three-Tier-Application/backend/src/main/java/com/ambar/rmm/RmmApplication.java
+/root/Manual-Three-Tier-Application/backend/src/main/java/com/ambar/rmm/model/Tenant.java
+/root/Manual-Three-Tier-Application/backend/src/main/java/com/ambar/rmm/WebConfig.java
+/root/Manual-Three-Tier-Application/backend/src/main/java/com/ambar/rmm/model/Agent.java
+/root/Manual-Three-Tier-Application/backend/src/main/java/com/ambar/rmm/controller/AgentController.java
+/root/Manual-Three-Tier-Application/backend/src/main/java/com/ambar/rmm/repository/TenantRepository.java
